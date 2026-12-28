@@ -32,7 +32,7 @@ jobs:
           node-version-file: .node-version
           package-manager-cache: false
       # googleapis/release-please-action v4.4.1 (release-please 17.3.0)
-      - uses: "googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759"
+      - uses: "googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc"
         id: release
         with:
           config-file: release-please-config.json
